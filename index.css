@@ -1,0 +1,48 @@
+body {
+  min-height: 100vh;
+
+  background-image: url("https://images.pexels.com/photos/35061275/pexels-photo-35061275.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: whitesmoke;
+
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navigation{
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 3rem;
+
+    
+}
+
+.navbar-items ul{
+    display: flex;
+    list-style: none;
+    gap: 1rem; 
+}
+
+.button-1{
+    background-color: #111A2C;
+    border-radius: 20px;
+    padding: 8px;
+    color: whitesmoke;
+    opacity: 0.8;
+    
+}
+
+.button-2{
+    background-color: whitesmoke;
+    border-radius: 20px;
+    padding: 8px;
+    color: #111A2C;
+
+}
